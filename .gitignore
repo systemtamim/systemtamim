@@ -1,0 +1,7 @@
+node_modules/
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+.env
