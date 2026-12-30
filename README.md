@@ -6,7 +6,7 @@
 
 | Project | What it does | Live |
 |---|---|---|
-| **Easy Share** v1.2 | Fast file transfer with no cable, account or internet — Phone↔Phone, Phone↔Computer, Computer↔Computer (Android + Windows) | [easyshare-app.pages.dev](https://easyshare-app.pages.dev) |
+| **Easy Share** v1.3 | Fast file transfer with no cable, account or internet — Phone↔Phone, Phone↔Computer, Computer↔Computer (Android + Windows) | [easyshare-app.pages.dev](https://easyshare-app.pages.dev) |
 | **গ্রামবন্ধু (GramBondhu)** | Agriculture & village services for Bangladesh's 64 districts — crop disease/pest scan, daily weather, prayer times, market prices, local services, blood donors | [grambondhu.web.app](https://grambondhu.web.app) |
 | **SAP Code Checker** | Warehouse material lookup — SAP/item code search, allergen info, production-date rules; English/বাংলা/العربية PWA with offline support | [sapcode.pages.dev](https://sapcode.pages.dev) |
 | **Digital Hazira** | School attendance system — Android app + web, QR/manual attendance, guardian SMS packages | [digital-hazira-app.web.app](https://digital-hazira-app.web.app) |
